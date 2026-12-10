@@ -1,0 +1,17 @@
+# Weekly dependency updates, minor+patch grouped. Majors come as single PRs.
+# Nothing auto-merges: patch/minor merge by a card after green tests; majors/flagged get a review card.
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "07:00"
+      timezone: "America/New_York"
+    open-pull-requests-limit: 5
+    groups:
+      npm-minor-patch:
+        update-types:
+          - "minor"
+          - "patch"
