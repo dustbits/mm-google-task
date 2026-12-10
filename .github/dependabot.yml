@@ -10,6 +10,10 @@ updates:
       time: "07:00"
       timezone: "America/New_York"
     open-pull-requests-limit: 5
+    # Titles/commits: "chore(deps): ..." or "chore(deps-dev): ..." (include: scope adds the scope).
+    commit-message:
+      prefix: "chore"
+      include: "scope"
     groups:
       npm-minor-patch:
         update-types:
